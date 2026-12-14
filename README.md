@@ -9,6 +9,10 @@ that turns spoken Persian commands — «پنجاه هزار تومان هزین
 > codebase. No cloud, no account, no tracking: speech, parsing, storage and
 > spoken replies all stay on the phone.
 
+![AvaLedger overview — offline Persian voice command parsed to a confirmed ledger entry](docs/assets/overview.svg)
+
+![AvaLedger architecture — speech, parsing, confirmation, local ledger and spoken reply, all on device](docs/assets/architecture.svg)
+
 ## Why
 
 Persian speakers manage money by voice long before they open a spreadsheet.
